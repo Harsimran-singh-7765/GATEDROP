@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Playwright CLI output (may contain credentials)
+.playwright-cli/
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Next.js and Turborepo build output
+.next/
+.turbo/
+*.tsbuildinfo
